@@ -1,93 +1,137 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="scroll-smooth">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Walky - Daily Step Counter</title>
-    <meta name="description" content="Track your daily steps, analyze your activity, and stay healthy with Walky.">
-    <link rel="stylesheet" href="style.css">
+    <title>Walky - Daily Step Counter & Pedometer</title>
+    <script src="https://cdn.tailwindcss.com"></script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
 </head>
 
-<body>
-    <header class="header">
-        <div class="container header-container">
-            <a href="#" class="logo">Walky</a>
-            <nav class="nav">
-                <a href="#features">Features</a>
-                <a href="#gallery">Gallery</a>
-                <a href="#contact">Contact</a>
-            </nav>
+<body class="antialiased">
+
+    <nav class="fixed w-full z-50 top-0 apple-blur border-b border-gray-100">
+        <div class="max-w-6xl mx-auto px-6 h-16 flex items-center justify-between">
+            <div class="flex items-center space-x-2">
+                <div class="w-8 h-8 bg-black rounded-lg flex items-center justify-center">
+                    <span class="text-white font-bold text-xs underline decoration-2">Walky</span>
+                </div>
+                <span class="text-lg font-semibold tracking-tight">Walky</span>
+            </div>
+            <a href="https://apps.apple.com/us/app/walky-daily-step-counter/id6758097221"
+                class="bg-black text-white px-5 py-2 rounded-full text-sm font-medium hover:bg-gray-800 transition-all">
+                Download
+            </a>
         </div>
-    </header>
+    </nav>
 
-    <main>
-        <section class="hero">
-            <div class="container hero-container">
-                <div class="hero-content">
-                    <h1>Every Step Counts</h1>
-                    <p class="hero-subtitle">Track your daily activity effortlessly with Walky. Simple, beautiful, and
-                        privacy-focused.</p>
-                </div>
+    <section class="pt-32 pb-20 px-6">
+        <div class="max-w-4xl mx-auto text-center">
+            <h1 class="text-5xl md:text-7xl font-bold tracking-tight mb-6 gradient-text leading-snug pb-2">
+                Every Step Counts Toward a Healthier You
+            </h1>
+            <p class="text-xl md:text-2xl text-gray-500 mb-10 max-w-2xl mx-auto leading-relaxed">
+                Track your daily activity, visualize your progress, and stay motivated with the simple,
+                battery-efficient step counter designed for your iPhone.
+            </p>
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+                <a href="https://apps.apple.com/us/app/walky-daily-step-counter/id6758097221"
+                    class="transition-transform active:scale-95">
+                    <img src="https://camo.githubusercontent.com/30f50ff4d0d1beb40b71be1f37066725334122311814765ef6045728f96dcce3/68747470733a2f2f646576656c6f7065722e6170706c652e636f6d2f6173736574732f656c656d656e74732f6261646765732f646f776e6c6f61642d6f6e2d7468652d6170702d73746f72652e737667"
+                        alt="Download on App Store" class="h-14">
+                </a>
             </div>
-        </section>
+        </div>
+    </section>
 
-        <section id="features" class="features">
-            <div class="container">
-                <h2 class="section-title">Why Walky?</h2>
-                <div class="features-grid">
-                    <div class="feature-card">
-                        <h3>Accurate Tracking</h3>
-                        <p>Precise step counting using your device's built-in sensors. Minimal battery drain.</p>
+    <section class="py-24 bg-gray-50 px-6">
+        <div class="max-w-6xl mx-auto">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+                <div class="text-center p-4">
+                    <div
+                        class="w-16 h-16 bg-white rounded-2xl shadow-sm flex items-center justify-center mx-auto mb-6 text-2xl">
+                        👣
                     </div>
-                    <div class="feature-card">
-                        <h3>Detailed History</h3>
-                        <p>View your progress over days, weeks, and months with beautiful charts.</p>
+                    <h3 class="text-xl font-bold mb-3">Accurate Step Tracking</h3>
+                    <p class="text-gray-500 leading-relaxed">Automatically counts your steps, distance, and calories
+                        burned with high precision using Apple Health integration.</p>
+                </div>
+                <div class="text-center p-4">
+                    <div
+                        class="w-16 h-16 bg-white rounded-2xl shadow-sm flex items-center justify-center mx-auto mb-6 text-2xl">
+                        📊
                     </div>
-                    <div class="feature-card">
-                        <h3>Privacy First</h3>
-                        <p>Your data stays on your device. No account required, no tracking.</p>
+                    <h3 class="text-xl font-bold mb-3">Insightful Charts</h3>
+                    <p class="text-gray-500 leading-relaxed">Visualize your daily, weekly, and monthly activity trends
+                        to stay on top of your fitness goals.</p>
+                </div>
+                <div class="text-center p-4">
+                    <div
+                        class="w-16 h-16 bg-white rounded-2xl shadow-sm flex items-center justify-center mx-auto mb-6 text-2xl">
+                        ⚡️
                     </div>
+                    <h3 class="text-xl font-bold mb-3">Battery Efficient</h3>
+                    <p class="text-gray-500 leading-relaxed">Designed to run in the background without draining your
+                        battery, perfect for all-day tracking.</p>
                 </div>
             </div>
-        </section>
+        </div>
+    </section>
 
-        <section id="gallery" class="gallery">
-            <div class="container">
-                <h2 class="section-title">App Gallery</h2>
-                <div class="gallery-grid">
-                    <img src="assets/screenshot-1.jpeg" alt="Walky App Home Screen" class="gallery-img">
-                    <img src="assets/screenshot-2.jpeg" alt="Walky Stats" class="gallery-img">
-                    <img src="assets/screenshot-3.jpeg" alt="Walky Charts" class="gallery-img">
-                    <img src="assets/screenshot-4.jpeg" alt="Walky History" class="gallery-img">
-                    <img src="assets/screenshot-5.jpeg" alt="Walky Settings" class="gallery-img">
+    <section class="py-24 overflow-hidden px-6">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-3xl md:text-5xl font-bold text-center mb-16 tracking-tight">Discover the App</h2>
+            <div class="flex overflow-x-auto space-x-6 pb-10 no-scrollbar snap-x snap-mandatory justify-start px-6">
+                <div class="flex-shrink-0 w-64 snap-start">
+                    <img src="assets/screenshot-1.jpeg" alt="App Screen 1"
+                        class="w-full h-auto rounded-3xl shadow-xl border border-gray-200">
+                </div>
+                <div class="flex-shrink-0 w-64 snap-start">
+                    <img src="assets/screenshot-2.jpeg" alt="App Screen 2"
+                        class="w-full h-auto rounded-3xl shadow-xl border border-gray-200">
+                </div>
+                <div class="flex-shrink-0 w-64 snap-start">
+                    <img src="assets/screenshot-3.jpeg" alt="App Screen 3"
+                        class="w-full h-auto rounded-3xl shadow-xl border border-gray-200">
+                </div>
+                <div class="flex-shrink-0 w-64 snap-start">
+                    <img src="assets/screenshot-4.jpeg" alt="App Screen 4"
+                        class="w-full h-auto rounded-3xl shadow-xl border border-gray-200">
+                </div>
+                <div class="flex-shrink-0 w-64 snap-start">
+                    <img src="assets/screenshot-5.jpeg" alt="App Screen 5"
+                        class="w-full h-auto rounded-3xl shadow-xl border border-gray-200">
                 </div>
             </div>
-        </section>
+        </div>
+        </div>
+    </section>
 
-        <section id="contact" class="cta">
-            <div class="container">
-                <h2>Ready to get moving?</h2>
-                <p>Start your journey to a healthier life today.</p>
-                <div class="support-info">
-                    <p>Need help? Contact us at <a href="mailto:sevinc.aeren@gmail.com">sevinc.aeren@gmail.com</a></p>
+
+
+    <footer class="py-16 bg-white border-t border-gray-100 px-6">
+        <div class="max-w-6xl mx-auto flex flex-col md:flex-row justify-between items-center gap-8">
+            <div class="text-center md:text-left">
+                <div class="flex items-center space-x-2 mb-4 justify-center md:justify-start">
+                    <div class="w-6 h-6 bg-black rounded flex items-center justify-center">
+                        <span class="text-white font-bold text-[8px] underline decoration-1">Walky</span>
+                    </div>
+                    <span class="font-bold">Walky</span>
                 </div>
+                <p class="text-gray-400 text-sm">©2024 Ali Eren Sevinc</p>
             </div>
-        </section>
-    </main>
-
-    <footer class="footer">
-        <div class="container footer-container">
-            <div class="footer-links">
-                <a href="privacy-policy.html">Privacy Policy</a>
-                <a href="terms-and-conditions.html">Terms & Conditions</a>
+            <div class="flex space-x-8 text-sm text-gray-500">
+                <a href="privacy-policy.html" class="hover:text-black transition-colors">Privacy Policy</a>
+                <a href="terms-and-conditions.html" class="hover:text-black transition-colors">Terms and Conditions</a>
+                <a href="mailto:sevinc.aeren@gmail.com" class="hover:text-black transition-colors">Contact</a>
             </div>
-            <p class="copyright">&copy; 2026 Walky. All rights reserved.</p>
         </div>
     </footer>
+
 </body>
 
 </html>
