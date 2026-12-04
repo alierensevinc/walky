@@ -1,26 +1,38 @@
-body {
-    font-family: 'Inter', sans-serif;
-    background-color: #ffffff;
-    color: #1d1d1f;
+:root {
+    --primary: #006C4C;
+    --primary-dark: #00543B;
+    --accent: #4CDE95;
+    --secondary: #4B6358;
+    --bg: #FBFDF9;
+    --surface: #EFF5F1;
+    --ink: #191C1A;
 }
 
-.apple-blur {
+body {
+    font-family: 'Montserrat', -apple-system, BlinkMacSystemFont, sans-serif;
+    background-color: var(--bg);
+    color: var(--ink);
+}
+
+.nav-blur {
     backdrop-filter: blur(20px);
     -webkit-backdrop-filter: blur(20px);
-    background: rgba(255, 255, 255, 0.8);
+    background: rgba(251, 253, 249, 0.85);
 }
 
-.gradient-text {
-    background: linear-gradient(180deg, #1d1d1f 0%, #434344 100%);
-    background-clip: text;
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
+.hero-glow {
+    background:
+        radial-gradient(600px circle at 80% 20%, rgba(76, 222, 149, 0.14), transparent 60%),
+        radial-gradient(500px circle at 15% 75%, rgba(0, 108, 76, 0.08), transparent 60%);
 }
 
-.iphone-mockup {
-    border: 8px solid #1d1d1f;
-    border-radius: 3rem;
-    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+.card-lift {
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.card-lift:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 20px 40px -16px rgba(0, 108, 76, 0.16);
 }
 
 .no-scrollbar::-webkit-scrollbar {

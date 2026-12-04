@@ -4,133 +4,347 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Walky - Daily Step Counter & Pedometer</title>
+    <title>Walky — Daily Step Counter &amp; Activity Tracker</title>
+    <meta name="description"
+        content="Track your daily steps, calories, distance, and 12-week streaks with Apple Health sync, Home &amp; Lock Screen widgets, and smart reminders.">
+    <meta property="og:title" content="Walky — Daily Step Counter &amp; Activity Tracker">
+    <meta property="og:description"
+        content="Clean, battery-efficient step tracking for iPhone with Apple Health, 12-week activity heatmaps, and widgets.">
+    <meta property="og:image" content="assets/icon.png">
+    <link rel="icon" type="image/png" href="assets/icon.png">
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
 </head>
 
-<body class="antialiased">
+<body class="antialiased selection:bg-[#006C4C] selection:text-white">
 
-    <nav class="fixed w-full z-50 top-0 apple-blur border-b border-gray-100">
+    <nav class="fixed w-full z-50 top-0 nav-blur border-b border-[#006C4C]/10">
         <div class="max-w-6xl mx-auto px-6 h-16 flex items-center justify-between">
-            <div class="flex items-center space-x-2">
-                <div class="w-8 h-8 bg-black rounded-lg flex items-center justify-center">
-                    <span class="text-white font-bold text-xs underline decoration-2">Walky</span>
-                </div>
-                <span class="text-lg font-semibold tracking-tight">Walky</span>
+            <a href="#" class="flex items-center gap-3">
+                <img src="assets/icon.png" alt="Walky Icon"
+                    class="w-9 h-9 rounded-xl shadow-sm border border-black/5">
+                <span class="text-lg font-bold tracking-tight text-[#191C1A]">Walky</span>
+            </a>
+            <div class="hidden md:flex items-center gap-8 text-sm font-medium text-[#4B6358]">
+                <a href="#features" class="hover:text-[#006C4C] transition-colors">Features</a>
+                <a href="#screens" class="hover:text-[#006C4C] transition-colors">Screens</a>
+                <a href="privacy-policy.html" class="hover:text-[#006C4C] transition-colors">Privacy</a>
             </div>
-            <a href="https://apps.apple.com/us/app/walky-daily-step-counter/id6758097221"
-                class="bg-black text-white px-5 py-2 rounded-full text-sm font-medium hover:bg-gray-800 transition-all">
+            <a href="https://apps.apple.com/app/id6758097221" target="_blank" rel="noopener noreferrer"
+                class="inline-flex items-center gap-2 bg-[#006C4C] hover:bg-[#00543B] text-white px-5 py-2.5 rounded-full text-sm font-semibold transition-all shadow-sm">
+                <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+                    <path
+                        d="M16.365 1.43c0 1.14-.493 2.27-1.177 3.08-.744.9-1.99 1.57-2.987 1.57-.12 0-.23-.02-.3-.03-.01-.06-.04-.22-.04-.39 0-1.15.572-2.27 1.206-2.98.804-.94 2.142-1.64 3.248-1.68.03.13.05.28.05.43zm4.565 15.71c-.03.07-.463 1.58-1.518 3.12-.945 1.34-1.94 2.71-3.43 2.71-1.517 0-1.9-.88-3.63-.88-1.698 0-2.302.91-3.67.91-1.377 0-2.332-1.26-3.428-2.8-1.287-1.82-2.323-4.63-2.323-7.28 0-4.28 2.797-6.55 5.552-6.55 1.448 0 2.675.95 3.6.95.865 0 2.222-1.01 3.902-1.01.613 0 2.886.06 4.374 2.19-.13.09-2.383 1.37-2.383 4.19 0 3.26 2.854 4.42 2.955 4.45z" />
+                </svg>
                 Download
             </a>
         </div>
     </nav>
 
-    <section class="pt-32 pb-20 px-6">
-        <div class="max-w-4xl mx-auto text-center">
-            <h1 class="text-5xl md:text-7xl font-bold tracking-tight mb-6 gradient-text leading-snug pb-2">
-                Every Step Counts Toward a Healthier You
-            </h1>
-            <p class="text-xl md:text-2xl text-gray-500 mb-10 max-w-2xl mx-auto leading-relaxed">
-                Track your daily activity, visualize your progress, and stay motivated with the simple,
-                battery-efficient step counter designed for your iPhone.
-            </p>
-            <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
-                <a href="https://apps.apple.com/us/app/walky-daily-step-counter/id6758097221"
-                    class="transition-transform active:scale-95">
-                    <img src="https://camo.githubusercontent.com/30f50ff4d0d1beb40b71be1f37066725334122311814765ef6045728f96dcce3/68747470733a2f2f646576656c6f7065722e6170706c652e636f6d2f6173736574732f656c656d656e74732f6261646765732f646f776e6c6f61642d6f6e2d7468652d6170702d73746f72652e737667"
-                        alt="Download on App Store" class="h-14">
-                </a>
+    <header class="pt-28 pb-20 md:pt-36 md:pb-28 px-6 hero-glow overflow-hidden">
+        <div class="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+            <div class="lg:col-span-6 text-center lg:text-left">
+                <div
+                    class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#EFF5F1] border border-[#006C4C]/15 text-[#006C4C] text-xs font-semibold tracking-wide uppercase mb-6">
+                    <span class="w-2 h-2 rounded-full bg-[#006C4C]"></span>
+                    Built for iPhone &amp; Apple Health
+                </div>
+
+                <h1
+                    class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-[#191C1A] leading-[1.1] mb-6">
+                    Every Step Counts Toward a
+                    <span class="text-[#006C4C]">Healthier Routine</span>
+                </h1>
+
+                <p class="text-base sm:text-lg text-[#4B6358] leading-relaxed mb-8 max-w-xl mx-auto lg:mx-0">
+                    Track daily steps, active calories, distance, and 12-week streaks in one calm, battery-friendly
+                    iOS experience with Home and Lock Screen widgets.
+                </p>
+
+                <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 mb-10">
+                    <a href="https://apps.apple.com/app/id6758097221" target="_blank" rel="noopener noreferrer"
+                        class="w-full sm:w-auto inline-flex items-center justify-center gap-3 bg-[#191C1A] hover:bg-black text-white px-7 py-4 rounded-2xl font-semibold transition-all shadow-lg shadow-black/10 active:scale-[0.98]">
+                        <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+                            <path
+                                d="M16.365 1.43c0 1.14-.493 2.27-1.177 3.08-.744.9-1.99 1.57-2.987 1.57-.12 0-.23-.02-.3-.03-.01-.06-.04-.22-.04-.39 0-1.15.572-2.27 1.206-2.98.804-.94 2.142-1.64 3.248-1.68.03.13.05.28.05.43zm4.565 15.71c-.03.07-.463 1.58-1.518 3.12-.945 1.34-1.94 2.71-3.43 2.71-1.517 0-1.9-.88-3.63-.88-1.698 0-2.302.91-3.67.91-1.377 0-2.332-1.26-3.428-2.8-1.287-1.82-2.323-4.63-2.323-7.28 0-4.28 2.797-6.55 5.552-6.55 1.448 0 2.675.95 3.6.95.865 0 2.222-1.01 3.902-1.01.613 0 2.886.06 4.374 2.19-.13.09-2.383 1.37-2.383 4.19 0 3.26 2.854 4.42 2.955 4.45z" />
+                        </svg>
+                        <div class="text-left leading-tight">
+                            <span class="block text-[10px] font-medium opacity-75 uppercase tracking-wider">Download on
+                                the</span>
+                            <span class="block text-base font-bold">App Store</span>
+                        </div>
+                    </a>
+
+                    <a href="#screens"
+                        class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-4 rounded-2xl bg-[#EFF5F1] hover:bg-[#E2EDE6] text-[#006C4C] font-semibold transition-colors">
+                        Explore Screens
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"
+                            aria-hidden="true">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                        </svg>
+                    </a>
+                </div>
+
+                <div
+                    class="flex flex-wrap items-center justify-center lg:justify-start gap-x-6 gap-y-2 text-xs font-semibold text-[#4B6358]">
+                    <span class="inline-flex items-center gap-2">
+                        <span class="w-1.5 h-1.5 rounded-full bg-[#006C4C]"></span>
+                        Apple Health Sync
+                    </span>
+                    <span class="inline-flex items-center gap-2">
+                        <span class="w-1.5 h-1.5 rounded-full bg-[#006C4C]"></span>
+                        Home &amp; Lock Widgets
+                    </span>
+                    <span class="inline-flex items-center gap-2">
+                        <span class="w-1.5 h-1.5 rounded-full bg-[#006C4C]"></span>
+                        6 Languages
+                    </span>
+                </div>
+            </div>
+
+            <div class="lg:col-span-6 flex items-center justify-center gap-4 sm:gap-6">
+                <div class="w-44 sm:w-56 -rotate-2 transition-transform duration-300 hover:rotate-0">
+                    <img src="assets/screenshots/en1.PNG" alt="Walky Daily Steps Screen"
+                        class="w-full h-auto rounded-[2.25rem] border-[6px] border-[#191C1A] bg-[#191C1A] shadow-2xl shadow-[#006C4C]/20">
+                </div>
+                <div class="w-44 sm:w-56 translate-y-6 rotate-2 transition-transform duration-300 hover:rotate-0">
+                    <img src="assets/screenshots/en2.PNG" alt="Walky 12-Week Activity Insights"
+                        class="w-full h-auto rounded-[2.25rem] border-[6px] border-[#191C1A] bg-[#191C1A] shadow-2xl shadow-[#006C4C]/20">
+                </div>
             </div>
         </div>
-    </section>
+    </header>
 
-    <section class="py-24 bg-gray-50 px-6">
+    <section id="features" class="py-24 bg-[#EFF5F1] px-6">
         <div class="max-w-6xl mx-auto">
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-12">
-                <div class="text-center p-4">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <p class="text-xs font-bold uppercase tracking-widest text-[#006C4C] mb-3">Features</p>
+                <h2 class="text-3xl md:text-4xl font-extrabold tracking-tight text-[#191C1A] mb-4">
+                    Everything you need to keep moving
+                </h2>
+                <p class="text-[#4B6358] leading-relaxed">
+                    Designed around clarity, speed, and zero clutter so checking your daily progress feels effortless.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="bg-[#FBFDF9] p-7 rounded-3xl border border-[#006C4C]/10 card-lift">
                     <div
-                        class="w-16 h-16 bg-white rounded-2xl shadow-sm flex items-center justify-center mx-auto mb-6 text-2xl">
-                        👣
+                        class="w-12 h-12 rounded-2xl bg-[#006C4C]/10 text-[#006C4C] flex items-center justify-center mb-5">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"
+                            aria-hidden="true">
+                            <path stroke-linecap="round" stroke-linejoin="round"
+                                d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z" />
+                        </svg>
                     </div>
-                    <h3 class="text-xl font-bold mb-3">Accurate Step Tracking</h3>
-                    <p class="text-gray-500 leading-relaxed">Automatically counts your steps, distance, and calories
-                        burned with high precision using Apple Health integration.</p>
+                    <h3 class="text-lg font-bold text-[#191C1A] mb-2">Apple Health Sync</h3>
+                    <p class="text-sm text-[#4B6358] leading-relaxed">
+                        Reads steps, distance, active energy, and flights climbed directly from Apple Health and Apple
+                        Watch with Motion sensor fallback.
+                    </p>
                 </div>
-                <div class="text-center p-4">
+
+                <div class="bg-[#FBFDF9] p-7 rounded-3xl border border-[#006C4C]/10 card-lift">
                     <div
-                        class="w-16 h-16 bg-white rounded-2xl shadow-sm flex items-center justify-center mx-auto mb-6 text-2xl">
-                        📊
+                        class="w-12 h-12 rounded-2xl bg-[#006C4C]/10 text-[#006C4C] flex items-center justify-center mb-5">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"
+                            aria-hidden="true">
+                            <path stroke-linecap="round" stroke-linejoin="round"
+                                d="M4 5a1 1 0 011-1h4a1 1 0 011 1v4a1 1 0 01-1 1H5a1 1 0 01-1-1V5zm10 0a1 1 0 011-1h4a1 1 0 011 1v4a1 1 0 01-1 1h-4a1 1 0 01-1-1V5zM4 15a1 1 0 011-1h4a1 1 0 011 1v4a1 1 0 01-1 1H5a1 1 0 01-1-1v-4zm10 0a1 1 0 011-1h4a1 1 0 011 1v4a1 1 0 01-1 1h-4a1 1 0 01-1-1v-4z" />
+                        </svg>
                     </div>
-                    <h3 class="text-xl font-bold mb-3">Insightful Charts</h3>
-                    <p class="text-gray-500 leading-relaxed">Visualize your daily, weekly, and monthly activity trends
-                        to stay on top of your fitness goals.</p>
+                    <h3 class="text-lg font-bold text-[#191C1A] mb-2">12-Week Activity Heatmap</h3>
+                    <p class="text-sm text-[#4B6358] leading-relaxed">
+                        Visualize 84 days of consistency in a tap-to-inspect activity grid alongside daily streaks, best
+                        day, and 7-day or 30-day charts.
+                    </p>
                 </div>
-                <div class="text-center p-4">
+
+                <div class="bg-[#FBFDF9] p-7 rounded-3xl border border-[#006C4C]/10 card-lift">
                     <div
-                        class="w-16 h-16 bg-white rounded-2xl shadow-sm flex items-center justify-center mx-auto mb-6 text-2xl">
-                        ⚡️
+                        class="w-12 h-12 rounded-2xl bg-[#006C4C]/10 text-[#006C4C] flex items-center justify-center mb-5">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"
+                            aria-hidden="true">
+                            <path stroke-linecap="round" stroke-linejoin="round"
+                                d="M12 18h.01M7 21h10a2 2 0 002-2V5a2 2 0 00-2-2H7a2 2 0 00-2 2v14a2 2 0 002 2z" />
+                        </svg>
                     </div>
-                    <h3 class="text-xl font-bold mb-3">Battery Efficient</h3>
-                    <p class="text-gray-500 leading-relaxed">Designed to run in the background without draining your
-                        battery, perfect for all-day tracking.</p>
+                    <h3 class="text-lg font-bold text-[#191C1A] mb-2">Home &amp; Lock Screen Widgets</h3>
+                    <p class="text-sm text-[#4B6358] leading-relaxed">
+                        Check today&apos;s steps, weekly averages, and the 12-week heatmap right from your Home Screen
+                        or Lock Screen without opening the app.
+                    </p>
+                </div>
+
+                <div class="bg-[#FBFDF9] p-7 rounded-3xl border border-[#006C4C]/10 card-lift">
+                    <div
+                        class="w-12 h-12 rounded-2xl bg-[#006C4C]/10 text-[#006C4C] flex items-center justify-center mb-5">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"
+                            aria-hidden="true">
+                            <path stroke-linecap="round" stroke-linejoin="round"
+                                d="M15 17h5l-1.405-1.405A2.032 2.032 0 0118 14.158V11a6.002 6.002 0 00-4-5.659V5a2 2 0 10-4 0v.341C7.67 6.165 6 8.388 6 11v3.159c0 .538-.214 1.055-.595 1.436L4 17h5m6 0v1a3 3 0 11-6 0v-1m6 0H9" />
+                        </svg>
+                    </div>
+                    <h3 class="text-lg font-bold text-[#191C1A] mb-2">Smart Progress Reminders</h3>
+                    <p class="text-sm text-[#4B6358] leading-relaxed">
+                        Adaptive nudges at 16:00, 18:00, 20:00, and 22:00 tailored to your remaining steps — automatically
+                        paused once you hit your goal.
+                    </p>
+                </div>
+
+                <div class="bg-[#FBFDF9] p-7 rounded-3xl border border-[#006C4C]/10 card-lift">
+                    <div
+                        class="w-12 h-12 rounded-2xl bg-[#006C4C]/10 text-[#006C4C] flex items-center justify-center mb-5">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"
+                            aria-hidden="true">
+                            <path stroke-linecap="round" stroke-linejoin="round"
+                                d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+                        </svg>
+                    </div>
+                    <h3 class="text-lg font-bold text-[#191C1A] mb-2">Private &amp; On-Device</h3>
+                    <p class="text-sm text-[#4B6358] leading-relaxed">
+                        No account required. Your step history and HealthKit metrics stay strictly on your iPhone and
+                        are never uploaded to external servers.
+                    </p>
+                </div>
+
+                <div class="bg-[#FBFDF9] p-7 rounded-3xl border border-[#006C4C]/10 card-lift">
+                    <div
+                        class="w-12 h-12 rounded-2xl bg-[#006C4C]/10 text-[#006C4C] flex items-center justify-center mb-5">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"
+                            aria-hidden="true">
+                            <path stroke-linecap="round" stroke-linejoin="round"
+                                d="M3 5h12M9 3v2m1.048 9.5A18.022 18.022 0 016.412 9m6.088 9h7M11 21l5-10 5 10M12.751 5C11.783 10.77 8.07 15.61 3 18.129" />
+                        </svg>
+                    </div>
+                    <h3 class="text-lg font-bold text-[#191C1A] mb-2">6 Languages &amp; Dark Mode</h3>
+                    <p class="text-sm text-[#4B6358] leading-relaxed">
+                        Available in English, Turkish, Spanish, Japanese, Korean, and Arabic, with instant in-app
+                        switching and adaptive Light &amp; Dark themes.
+                    </p>
                 </div>
             </div>
         </div>
     </section>
 
-    <section class="py-24 overflow-hidden px-6">
+    <section id="screens" class="py-24 px-6">
         <div class="max-w-6xl mx-auto">
-            <h2 class="text-3xl md:text-5xl font-bold text-center mb-16 tracking-tight">Discover the App</h2>
-            <div class="flex overflow-x-auto space-x-6 pb-10 no-scrollbar snap-x snap-mandatory justify-start px-6">
-                <div class="flex-shrink-0 w-64 snap-start">
-                    <img src="assets/screenshot-1.jpeg" alt="App Screen 1"
-                        class="w-full h-auto rounded-3xl shadow-xl border border-gray-200">
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
+                <div>
+                    <p class="text-xs font-bold uppercase tracking-widest text-[#006C4C] mb-3">App Preview</p>
+                    <h2 class="text-3xl md:text-4xl font-extrabold tracking-tight text-[#191C1A]">
+                        Inside Walky 2.0
+                    </h2>
                 </div>
-                <div class="flex-shrink-0 w-64 snap-start">
-                    <img src="assets/screenshot-2.jpeg" alt="App Screen 2"
-                        class="w-full h-auto rounded-3xl shadow-xl border border-gray-200">
-                </div>
-                <div class="flex-shrink-0 w-64 snap-start">
-                    <img src="assets/screenshot-3.jpeg" alt="App Screen 3"
-                        class="w-full h-auto rounded-3xl shadow-xl border border-gray-200">
-                </div>
-                <div class="flex-shrink-0 w-64 snap-start">
-                    <img src="assets/screenshot-4.jpeg" alt="App Screen 4"
-                        class="w-full h-auto rounded-3xl shadow-xl border border-gray-200">
-                </div>
-                <div class="flex-shrink-0 w-64 snap-start">
-                    <img src="assets/screenshot-5.jpeg" alt="App Screen 5"
-                        class="w-full h-auto rounded-3xl shadow-xl border border-gray-200">
+
+                <div class="inline-flex items-center gap-1.5 bg-[#EFF5F1] p-1.5 rounded-2xl self-start md:self-auto"
+                    role="group" aria-label="Screenshot language">
+                    <button type="button" data-lang="en"
+                        class="lang-btn px-3.5 py-1.5 rounded-xl text-xs font-bold bg-[#006C4C] text-white transition-all">EN</button>
+                    <button type="button" data-lang="es"
+                        class="lang-btn px-3.5 py-1.5 rounded-xl text-xs font-bold text-[#4B6358] hover:text-[#191C1A] transition-all">ES</button>
+                    <button type="button" data-lang="jp"
+                        class="lang-btn px-3.5 py-1.5 rounded-xl text-xs font-bold text-[#4B6358] hover:text-[#191C1A] transition-all">JA</button>
+                    <button type="button" data-lang="ko"
+                        class="lang-btn px-3.5 py-1.5 rounded-xl text-xs font-bold text-[#4B6358] hover:text-[#191C1A] transition-all">KO</button>
+                    <button type="button" data-lang="ar"
+                        class="lang-btn px-3.5 py-1.5 rounded-xl text-xs font-bold text-[#4B6358] hover:text-[#191C1A] transition-all">AR</button>
                 </div>
             </div>
-        </div>
+
+            <div class="flex overflow-x-auto gap-6 pb-4 no-scrollbar snap-x snap-mandatory">
+                <div class="flex-shrink-0 w-60 sm:w-64 snap-start">
+                    <img data-slide="1" src="assets/store/en/en1.jpeg" alt="Daily step tracker screen"
+                        class="w-full h-auto rounded-[2rem] shadow-xl border border-black/5">
+                </div>
+                <div class="flex-shrink-0 w-60 sm:w-64 snap-start">
+                    <img data-slide="2" src="assets/store/en/en2.jpeg" alt="12-week activity heatmap screen"
+                        class="w-full h-auto rounded-[2rem] shadow-xl border border-black/5">
+                </div>
+                <div class="flex-shrink-0 w-60 sm:w-64 snap-start">
+                    <img data-slide="3" src="assets/store/en/en3.jpeg" alt="Home screen weekly widget"
+                        class="w-full h-auto rounded-[2rem] shadow-xl border border-black/5">
+                </div>
+                <div class="flex-shrink-0 w-60 sm:w-64 snap-start">
+                    <img data-slide="4" src="assets/store/en/en4.jpeg" alt="Home screen heatmap widget"
+                        class="w-full h-auto rounded-[2rem] shadow-xl border border-black/5">
+                </div>
+                <div class="flex-shrink-0 w-60 sm:w-64 snap-start">
+                    <img data-slide="5" src="assets/store/en/en5.jpeg" alt="Lock screen widgets"
+                        class="w-full h-auto rounded-[2rem] shadow-xl border border-black/5">
+                </div>
+            </div>
         </div>
     </section>
 
-
-
-    <footer class="py-16 bg-white border-t border-gray-100 px-6">
-        <div class="max-w-6xl mx-auto flex flex-col md:flex-row justify-between items-center gap-8">
-            <div class="text-center md:text-left">
-                <div class="flex items-center space-x-2 mb-4 justify-center md:justify-start">
-                    <div class="w-6 h-6 bg-black rounded flex items-center justify-center">
-                        <span class="text-white font-bold text-[8px] underline decoration-1">Walky</span>
-                    </div>
-                    <span class="font-bold">Walky</span>
+    <section class="pb-24 px-6">
+        <div
+            class="max-w-6xl mx-auto bg-[#006C4C] text-white rounded-[2.5rem] p-10 md:p-16 flex flex-col md:flex-row items-center justify-between gap-10 shadow-2xl shadow-[#006C4C]/20">
+            <div class="flex flex-col sm:flex-row items-center gap-6 text-center sm:text-left">
+                <img src="assets/icon.png" alt="Walky App Icon"
+                    class="w-20 h-20 rounded-3xl shadow-lg border border-white/20 flex-shrink-0">
+                <div>
+                    <h2 class="text-2xl md:text-3xl font-extrabold tracking-tight mb-2">
+                        Start building your daily streak
+                    </h2>
+                    <p class="text-white/80 text-sm md:text-base max-w-md">
+                        Free on the App Store for iPhone. Connect Apple Health in seconds and keep your goals in sight.
+                    </p>
                 </div>
-                <p class="text-gray-400 text-sm">©2024 Ali Eren Sevinc</p>
             </div>
-            <div class="flex space-x-8 text-sm text-gray-500">
-                <a href="privacy-policy.html" class="hover:text-black transition-colors">Privacy Policy</a>
-                <a href="terms-and-conditions.html" class="hover:text-black transition-colors">Terms and Conditions</a>
-                <a href="mailto:sevinc.aeren@gmail.com" class="hover:text-black transition-colors">Contact</a>
+
+            <a href="https://apps.apple.com/app/id6758097221" target="_blank" rel="noopener noreferrer"
+                class="flex-shrink-0 inline-flex items-center gap-3 bg-white hover:bg-[#EFF5F1] text-[#006C4C] px-7 py-4 rounded-2xl font-bold transition-all shadow-lg active:scale-[0.98]">
+                <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+                    <path
+                        d="M16.365 1.43c0 1.14-.493 2.27-1.177 3.08-.744.9-1.99 1.57-2.987 1.57-.12 0-.23-.02-.3-.03-.01-.06-.04-.22-.04-.39 0-1.15.572-2.27 1.206-2.98.804-.94 2.142-1.64 3.248-1.68.03.13.05.28.05.43zm4.565 15.71c-.03.07-.463 1.58-1.518 3.12-.945 1.34-1.94 2.71-3.43 2.71-1.517 0-1.9-.88-3.63-.88-1.698 0-2.302.91-3.67.91-1.377 0-2.332-1.26-3.428-2.8-1.287-1.82-2.323-4.63-2.323-7.28 0-4.28 2.797-6.55 5.552-6.55 1.448 0 2.675.95 3.6.95.865 0 2.222-1.01 3.902-1.01.613 0 2.886.06 4.374 2.19-.13.09-2.383 1.37-2.383 4.19 0 3.26 2.854 4.42 2.955 4.45z" />
+                </svg>
+                Download for iPhone
+            </a>
+        </div>
+    </section>
+
+    <footer class="py-12 border-t border-[#006C4C]/10 px-6">
+        <div class="max-w-6xl mx-auto flex flex-col md:flex-row justify-between items-center gap-6">
+            <div class="flex items-center gap-3">
+                <img src="assets/icon.png" alt="Walky" class="w-7 h-7 rounded-lg border border-black/5">
+                <span class="font-bold text-[#191C1A]">Walky</span>
+                <span class="text-sm text-[#4B6358]">&copy; 2026 Ali Eren Sevinc</span>
+            </div>
+            <div class="flex flex-wrap justify-center gap-7 text-sm font-medium text-[#4B6358]">
+                <a href="privacy-policy.html" class="hover:text-[#006C4C] transition-colors">Privacy Policy</a>
+                <a href="terms-and-conditions.html" class="hover:text-[#006C4C] transition-colors">Terms and
+                    Conditions</a>
+                <a href="mailto:sevinc.aeren@gmail.com" class="hover:text-[#006C4C] transition-colors">Contact</a>
             </div>
         </div>
     </footer>
+
+    <script>
+        (function () {
+            const buttons = document.querySelectorAll('.lang-btn');
+            const slides = document.querySelectorAll('[data-slide]');
+
+            buttons.forEach((btn) => {
+                btn.addEventListener('click', () => {
+                    const lang = btn.dataset.lang;
+                    slides.forEach((img) => {
+                        img.src = `assets/store/${lang}/${lang}${img.dataset.slide}.jpeg`;
+                    });
+                    buttons.forEach((b) => {
+                        const active = b === btn;
+                        b.classList.toggle('bg-[#006C4C]', active);
+                        b.classList.toggle('text-white', active);
+                        b.classList.toggle('text-[#4B6358]', !active);
+                    });
+                });
+            });
+        })();
+    </script>
 
 </body>
 
